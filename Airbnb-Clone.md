@@ -128,7 +128,6 @@ information.
     ```json
     {
       "user": {
-<img width="742" alt="airbnb_dbdiagram" src="https://user-images.githubusercontent.com/102838003/212951115-fdef7454-b06d-4136-afe1-f6d946a92f64.png">
 
         "id": 1,
         "firstName": "John",
